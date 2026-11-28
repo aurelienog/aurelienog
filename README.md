@@ -120,7 +120,7 @@ Next.js • TypeScript
 
 ## 🎓 42 Cursus
 
-Current level: **6.58** (Common Core)
+Current level: **7.87** (Common Core)
 
 Progress: 🟪🟪🟪🟪🟪🟪⬜⬜⬜⬜ 57%
 
