@@ -125,7 +125,7 @@ Current level: **7.87** (Common Core)
 Progress: 🟪🟪🟪🟪🟪🟪⬜⬜⬜⬜ 57%
 
 Highlights:
-- ✅ 24 projects
+- ✅ 25 projects
 - 🏆 Exam Rank 02 / Exam Rank 03 / Exam Rank 04
 - ⏱️ 1500+ hours of coursework
 
